@@ -10,4 +10,4 @@
 
 로그인, 계정 저장, 운동 후 규칙 판단, 컨디션, 목표, 내일 훈련, 어제 추천 질문은 서버가 있는 다음이다. 개발 서버는 집 서피스 프로의 API다. 주소 이름은 `<개발용 API 주소>`로만 적는다. hoohaa.run은 고치지 않는다. [platforms.md](platforms.md)
 
-이 범위의 작업 프롬프트는 [../tasks/v4-health.md](../tasks/v4-health.md)다.
+이 범위의 작업 프롬프트는 [../tasks/v4-health.md](../tasks/v4-health.md)다. 서버와 로그인의 작업 프롬프트는 [../tasks/server.md](../tasks/server.md)다.
